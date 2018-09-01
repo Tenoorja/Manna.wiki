@@ -1,4 +1,4 @@
-This is an idea for a MediaWiki extension that enables MediaWiki installations to create new user accounts after a fee of Manna cryptocurrency fee is paid. This effectively creates the ability for MediaWiki sites to be function as paid membership websites with Manna as a method of payment. MediaWiki users paying in Manna will have the ability to edit pages and be part of a community. 
+This is an idea for a MediaWiki extension that enables MediaWiki installations to create new user accounts after a fee of Manna cryptocurrency fee is paid. This effectively creates the ability for MediaWiki sites to be function as paid membership websites with Manna as a method of payment. MediaWiki users paying in Manna will have the ability to edit pages and be part of a community. When they stop paying dues in Manna, then their account will be locked from editing. Memberships can be restarted at any time. 
 
 MediaWiki is the software that runs Wikipedia. 
 
