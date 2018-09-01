@@ -13,3 +13,5 @@ The extension can be called Extension:Manna.
 If you want to see this MediaWiki extension created, please contribute to this Gitcoin reward.
 
 Please contribute to the specifications. Just please make sure that they are inline with this general description of the extension here. 
+
+Recommended default fees are 1 Manna per month or 10 Manna per year. The default membership fees could be lowered as the value of Manna increases. 
